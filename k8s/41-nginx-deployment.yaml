@@ -10,8 +10,10 @@ spec:
   selector:
     matchLabels:
       app: nginx
-  template:
+    template:
     metadata:
+      annotations:
+        config-version: "2"
       labels:
         app: nginx
     spec:
